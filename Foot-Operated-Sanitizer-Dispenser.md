@@ -1,0 +1,7 @@
+**# Foot Operated Sanitizer Dispenser**
+
+Hand hygiene has now become a regular aspect of our lives during the Covid-19 crisis. Since we don't know whether the people around us have contracted the virus or not, it is impossible to transfer the sanitizer personally. After recognizing the situation that's why there's an invention of a **[Foot Operated Sanitizer Dispenser](https://www.mvikas.in/home-appliances)** available on the market. Utilizing the **Foot Operated Sanitizer Dispenser**, users can clean their hands, without touching the bottles or machine. This can help prevent cross-contamination. The dispensers are ideal for areas with a lot of people, such as cinema theatres, shopping malls parks, hospitals, etc. We'd recommend the most reliable website for these dispensers that operate on foot at the best cost.
+
+![](https://miro.medium.com/max/1400/1*4AUi2qsZbvJoqyQbtbq_Kw.png)
+
+A  **Foot Operated Sanitizer Dispenser** Suppliers, MVIKAS is a B2B industry with more than 59,000 members and various gathering partners across India. MVIKAS offers a product that is simple in its design of the assembly. It is touch-free and has long-lasting features. The dispenser is of high quality and requires minimal maintenance. The hand sanitizer with a foot-operated machine is made of a stainless steel structure that can be used in both dry and wet weather conditions. It features an open design which allows the user to wash it down easily.
